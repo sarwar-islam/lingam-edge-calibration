@@ -30,3 +30,6 @@ Reproduce (Python venv in `.venv`, run from this folder):
    - `python code/analyze.py "results/official/parts/main_*.pkl" results/official`, and the same arguments for `code/explore.py`
    - `python code/analyze_ext.py "results/official/parts/ext_*.pkl" results/official "results/official/parts/main_*.pkl"`, and the same for `code/explore_ext.py`
 7. `python code/data_quality.py`; `python code/figures.py`; `python code/assemble.py`; `python code/build_docx.py`
+
+## License
+MIT, see `LICENSE`. The license covers this repository only; the two datasets keep the terms of their sources.
