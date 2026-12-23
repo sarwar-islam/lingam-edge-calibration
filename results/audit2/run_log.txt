@@ -1,0 +1,19 @@
+abl_BASE_5000_A_0.3.pkl 840 s fails {} elapsed 14 min
+std_BASE_5000_A_0.3.pkl 621 s fails {} elapsed 24 min
+std_BASE_200_A_0.3.pkl 233 s fails {} elapsed 28 min
+std_BASE_500_A_0.3.pkl 257 s fails {} elapsed 32 min
+abl_BASE_500_A_0.3.pkl 374 s fails {} elapsed 39 min
+hard_WEAKC_1500_A_0.3.pkl 330 s fails {} elapsed 44 min
+hard_NONLIN_1500_A_0.3.pkl 333 s fails {} elapsed 50 min
+hard_K5_1500_A_0.3.pkl 356 s fails {} elapsed 56 min
+hard_MIXED_1500_mixed_0.3.pkl 328 s fails {} elapsed 61 min
+hard_COMBO_1500_D_0.4.pkl 799 s fails {} elapsed 74 min
+std_BASE_500_B_0.3.pkl 401 s fails {} elapsed 81 min
+std_BASE_500_C_0.3.pkl 478 s fails {} elapsed 89 min
+std_BASE_500_D_0.3.pkl 387 s fails {} elapsed 96 min
+std_BASE_5000_C_0.3.pkl 1273 s fails {} elapsed 117 min
+std_BASE_5000_D_0.3.pkl 1028 s fails {} elapsed 134 min
+std_BASE_5000_B_0.3.pkl 818 s fails {} elapsed 148 min
+abl_BASE_1500_A_0.3.pkl 503 s fails {} elapsed 156 min
+boots_BASE_1500_A_0.3.pkl 942 s fails {} elapsed 172 min
+done

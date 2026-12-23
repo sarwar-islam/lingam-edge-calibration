@@ -1,0 +1,14 @@
+BASE_5000_A_0.3.pkl 1793 s fails {} elapsed 30
+BASE_1500_A_0.3.pkl 977 s fails {} elapsed 46
+BASE_200_A_0.3.pkl 726 s fails {} elapsed 58
+BASE_500_A_0.3.pkl 760 s fails {} elapsed 71
+BASE_5000_B_0.3.pkl 1700 s fails {} elapsed 99
+BASE_5000_C_0.3.pkl 1698 s fails {} elapsed 128
+BASE_5000_D_0.3.pkl 1676 s fails {} elapsed 156
+K5_1500_A_0.3.pkl 693 s fails {} elapsed 167
+MIXED_1500_mixed_0.3.pkl 638 s fails {} elapsed 178
+COMBO_1500_D_0.4.pkl 1347 s fails {} elapsed 200
+BASE_500_B_0.3.pkl 531 s fails {} elapsed 209
+BASE_500_C_0.3.pkl 556 s fails {} elapsed 218
+BASE_500_D_0.3.pkl 534 s fails {} elapsed 227
+done

@@ -1,0 +1,32 @@
+std_BASE_500_A_0.3.pkl 1017 s fails {} elapsed 17 min
+std_BASE_500_B_0.3.pkl 739 s fails {} elapsed 29 min
+std_BASE_500_C_0.3.pkl 747 s fails {} elapsed 42 min
+std_BASE_500_D_0.3.pkl 603 s fails {} elapsed 52 min
+abl_BASE_500_A_0.3.pkl 841 s fails {} elapsed 66 min
+std_BASE_1500_A_0.3.pkl 736 s fails {} elapsed 78 min
+std_BASE_1500_B_0.3.pkl 776 s fails {} elapsed 91 min
+std_BASE_1500_C_0.3.pkl 778 s fails {} elapsed 104 min
+std_BASE_1500_D_0.3.pkl 667 s fails {} elapsed 115 min
+std_BASE_5000_A_0.3.pkl 1715 s fails {} elapsed 144 min
+std_BASE_5000_B_0.3.pkl 1779 s fails {} elapsed 173 min
+std_BASE_5000_C_0.3.pkl 1964 s fails {} elapsed 206 min
+std_BASE_5000_D_0.3.pkl 1939 s fails {} elapsed 238 min
+abl_BASE_1500_A_0.3.pkl 1548 s fails {} elapsed 264 min
+abl_BASE_5000_A_0.3.pkl 2893 s fails {} elapsed 312 min
+std_BASE_1500_A_0.1.pkl 701 s fails {} elapsed 324 min
+std_BASE_1500_B_0.1.pkl 620 s fails {} elapsed 334 min
+std_BASE_1500_C_0.1.pkl 574 s fails {} elapsed 344 min
+std_BASE_1500_D_0.1.pkl 620 s fails {} elapsed 354 min
+std_BASE_1500_A_0.5.pkl 468 s fails {} elapsed 362 min
+std_BASE_1500_B_0.5.pkl 431 s fails {} elapsed 369 min
+std_BASE_1500_C_0.5.pkl 534 s fails {} elapsed 378 min
+std_BASE_1500_D_0.5.pkl 491 s fails {} elapsed 386 min
+std_BASE_1500_A_0.7.pkl 455 s fails {'LD': 592, 'MLINGAM': 592} elapsed 394 min
+std_BASE_1500_B_0.7.pkl 441 s fails {'LD': 74, 'MLINGAM': 74} elapsed 401 min
+std_BASE_1500_C_0.7.pkl 549 s fails {'LD': 1211, 'MLINGAM': 1211} elapsed 410 min
+std_BASE_1500_D_0.7.pkl 478 s fails {'LD': 602, 'MLINGAM': 602} elapsed 418 min
+std_GAUSS_1500_A_0.3.pkl 556 s fails {} elapsed 428 min
+std_T5_1500_A_0.3.pkl 552 s fails {} elapsed 437 min
+std_DENSE_1500_A_0.3.pkl 508 s fails {} elapsed 445 min
+std_P20_1500_A_0.3.pkl 2556 s fails {} elapsed 488 min
+done
